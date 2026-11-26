@@ -92,7 +92,7 @@ class Other(Base):
         )
 
     def jiShi2(self, max=True):
-        """集市只跑:泉州、临安
+        """集市只跑: 临安、泉州
 
         :param max: 是否执行泉州的跑商（默认 true）
         :return none:

@@ -54,7 +54,7 @@ def do_task(option: TaskOption):
     # game.Other.jingJiChang()
     # game.Other.youShanXunBao(250)
     # game.Other.jiShi()
-    # game.Other.jiShi2()
+    game.Other.jiShi2()
     # game.Other.shengChenGang_chouJiang()
 
     # game.ZuDui.shenKun(0)
@@ -78,9 +78,9 @@ def more_task(lock, event):
     )
     global processList
     games = [
-        Game(131934, "2548918215"),
-        Game(132376, "2468659059"),
-        Game(132458, "3305194332"),
+        Game(329148, "2548918215"),
+        Game(132588, "2468659059"),
+        Game(263094, "3305194332"),
         # Game(787848, "111"),
         # Game(591254, "222"),
         # Game(460644, "333"),
